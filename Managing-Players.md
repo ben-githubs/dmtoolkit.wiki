@@ -4,7 +4,7 @@ From this page, you can also add, edit, or remove players as needed.
 
 # Overview
 
-<img width="1442" height="611" alt="image" src="https://github.com/user-attachments/assets/3c5f4792-bef3-40c4-882d-fa8ef3de05d6" />
+<img width="1442" alt="image" src="https://github.com/user-attachments/assets/3c5f4792-bef3-40c4-882d-fa8ef3de05d6" />
 
 1. Click here to open the new player character creation page.
 2. Filter the displayed player characters according to their tags. See below for more info on tagging.
@@ -14,7 +14,7 @@ From this page, you can also add, edit, or remove players as needed.
 
 # Adding a New Player Character
 
-<img width="1428" height="490" alt="image" src="https://github.com/user-attachments/assets/2d414bcb-904e-4e69-96db-6b7fe76defd2" />
+<img width="1428" alt="image" src="https://github.com/user-attachments/assets/2d414bcb-904e-4e69-96db-6b7fe76defd2" />
 
 Adding new player characters is easy. Above is an example of the character Bilbo Baggins from the book *the Hobbit*.
 
